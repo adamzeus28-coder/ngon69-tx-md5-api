@@ -1,0 +1,4 @@
+name = "ngon69-tx-md5-api"
+main = "worker-md5.js"
+compatibility_date = "2026-04-01"
+workers_dev = true
